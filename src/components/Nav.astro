@@ -1,0 +1,96 @@
+---
+interface Props {
+  currentPath: string;
+}
+const { currentPath } = Astro.props;
+
+const articles = [
+  { label: 'Outdated Facts', href: '/outdated-facts' },
+  { label: 'How To Reduce Hallucinations in Generative AI', href: '/how-to-reduce-hallucinations-in-generative-ai-responses-a-comprehensive-guide-for-professionals' },
+  { label: "Generative AI's Dark Side", href: '/generative-ai-dark-side-amplifying-misinformation-and-dumbing-down-society' },
+  { label: 'The Anatomy of a Perfect Product Page', href: '/the-anatomy-of-a-perfect-product-page' },
+  { label: 'Skyrocketing UK Loyalty Memberships', href: '/skyrocketing-uk-loyalty-memberships-reshape-market-dynamics' },
+  { label: 'Predictions for 2025 in AR and eCommerce', href: '/predictions-for-2025-in-augmented-reality-and-ecommerce' },
+  { label: 'Google Loses Court Case Over Search Dominance', href: '/summarised-tech-news/google-lose-court-case-over-search-dominance' },
+  { label: 'Why DNSSEC is Not Recommended for Shopify', href: '/why-dnssec-is-not-recommended-for-shopify-domains' },
+];
+
+const navLinks = [
+  { label: 'Shopify Stores', href: '/' },
+  { label: 'Web Design', href: '/squarespace-expert-web-designer-torbay-devon' },
+  { label: 'SEO Expertise', href: '/seo-expert-torbay' },
+  { label: 'Reviews', href: '/reviews' },
+  { label: 'About me', href: '/about' },
+];
+---
+
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="/" class="nav-logo" aria-label="LetsGetDigital home">
+      <img
+        src="https://images.squarespace-cdn.com/content/v1/5e97237cccd13e3d29fe55a2/3c1e7cbf-ffff-4854-94f2-3b643f516ce9/LetsGetDigital-logo-2_copy-removebg-preview.png?format=300w"
+        alt="LetsGetDigital"
+        width="160"
+        height="36"
+      />
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links-wrap" aria-label="Toggle menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" id="icon-menu">
+        <line x1="3" y1="6" x2="19" y2="6"/>
+        <line x1="3" y1="11" x2="19" y2="11"/>
+        <line x1="3" y1="16" x2="19" y2="16"/>
+      </svg>
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" id="icon-close" style="display:none">
+        <line x1="4" y1="4" x2="18" y2="18"/>
+        <line x1="18" y1="4" x2="4" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="nav-links-wrap" id="nav-links-wrap">
+      <ul class="nav-links" role="list">
+        {navLinks.map(link => (
+          <li>
+            <a href={link.href} class={currentPath === link.href ? 'active' : ''}>
+              {link.label}
+            </a>
+          </li>
+        ))}
+        <li class="nav-dropdown">
+          <button aria-haspopup="true" aria-expanded="false">Articles ▾</button>
+          <ul class="nav-dropdown-menu" role="list">
+            {articles.map(a => (
+              <li><a href={a.href}>{a.label}</a></li>
+            ))}
+          </ul>
+        </li>
+        <li>
+          <a href="/contact" class={currentPath === '/contact' ? 'active' : ''}>Contact</a>
+        </li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:+441803431013" class="nav-phone">01803 431013</a>
+        <a href="/contact" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.875rem;">
+          Get in touch
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const toggle = document.getElementById('nav-toggle');
+  const wrap   = document.getElementById('nav-links-wrap');
+  const iconMenu  = document.getElementById('icon-menu');
+  const iconClose = document.getElementById('icon-close');
+
+  toggle?.addEventListener('click', () => {
+    const open = wrap?.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+    if (iconMenu && iconClose) {
+      iconMenu.style.display  = open ? 'none' : 'block';
+      iconClose.style.display = open ? 'block' : 'none';
+    }
+  });
+</script>

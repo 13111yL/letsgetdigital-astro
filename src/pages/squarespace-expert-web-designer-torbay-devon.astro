@@ -1,0 +1,147 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const portfolio = [
+  { name: 'Clovelly Lakes', url: 'https://www.clovellylakes.co.uk' },
+  { name: 'Sunnyside Cottage', url: 'https://sunnyside-cottage.co.uk' },
+  { name: 'DDC Scaffolding', url: 'https://ddcscaffolding.co.uk' },
+  { name: 'The Dittos of Dawlish', url: 'https://dittosofdawlish.com', img: 'https://images.squarespace-cdn.com/content/v1/5e97237cccd13e3d29fe55a2/c2504ece-645c-4455-b661-509d41a67881/dittos-of-dawlish-website.jpg' },
+  { name: 'La Buena Vida Escapes', url: 'https://labuenavidaescapes.com', img: 'https://images.squarespace-cdn.com/content/v1/5e97237cccd13e3d29fe55a2/40a51fa4-cf9e-4eb0-98cd-c80055e5d966/LABUENAVIDA.jpg' },
+  { name: 'Insulated Garden Rooms', url: 'https://insulated-garden-rooms.co.uk', img: 'https://images.squarespace-cdn.com/content/v1/5e97237cccd13e3d29fe55a2/92d03946-31f3-442d-b2fa-81e5a18294b3/insultaed-garden-rooms-website-macbook-pro.jpg' },
+  { name: 'TintWorkX', url: 'https://tintworxtorquay.co.uk', img: 'https://images.squarespace-cdn.com/content/v1/5e97237cccd13e3d29fe55a2/1614870111944-PCOZ64Z4JIGOSTMAJLJ0/tintworx-squarespace-web-design.jpg' },
+  { name: 'Ravensfield House', url: 'https://ravensfieldhouse.co.uk', img: 'https://images.squarespace-cdn.com/content/v1/5e97237cccd13e3d29fe55a2/8d762f32-1a9b-4105-ab9e-e2466708080f/RAVENSFIELD-HOUSE-WEBSITE.jpg' },
+];
+
+const steps = [
+  { n: '01', title: 'Scope and priorities', desc: 'What the site needs to achieve, what's blocking that today, and what success looks like for your business.' },
+  { n: '02', title: 'Structure and build', desc: 'Page hierarchy, navigation, content layout, and implementation in Squarespace with whatever technical work the job requires.' },
+  { n: '03', title: 'Handover and support', desc: 'A site you can maintain confidently, plus ongoing improvements if you want a monthly arrangement.' },
+];
+---
+
+<Layout
+  title="Web Designer & Squarespace Specialist in Torbay, Devon | LetsGetDigital"
+  description="Squarespace Circle Gold Partner offering professional web design in Torbay and Devon. Brochure sites built for clarity, credibility, and search performance."
+  canonical="https://letsgetdigital.net/squarespace-expert-web-designer-torbay-devon"
+>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Web design</span>
+      <h1>Web designer &amp; Squarespace specialist in Torbay, Devon</h1>
+      <p>
+        Most businesses don't need a complicated website. They need one that answers customer questions, looks credible, and ranks for the searches that matter.
+      </p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section">
+    <div class="container">
+      <div class="service-intro">
+        <div>
+          <span class="section-label">The situation</span>
+          <h2>Two paths to the same problem</h2>
+          <p style="margin-top: 1rem;">
+            Some businesses start building in Squarespace and realise they lack the design knowledge or technical skill to execute what they're picturing. Others want a brochure site built properly from the outset, with no interest in managing the build themselves.
+          </p>
+          <p style="margin-top: 1rem;">
+            Both need someone who understands web design fundamentals and knows the platform in depth.
+          </p>
+          <p style="margin-top: 1rem;">
+            As a Squarespace Circle Gold Partner, I can apply advanced customisation when needed, including custom CSS, code injection, and structural changes that go beyond standard templates. I also know when to keep things simple, and when Squarespace isn't the right tool.
+          </p>
+        </div>
+        <div>
+          <span class="section-label">You may need help if...</span>
+          <ul class="service-checklist">
+            <li>Your site looks fine, but it isn't generating enquiries</li>
+            <li>You started building it yourself and the structure has become difficult to fix</li>
+            <li>Mobile layout feels cramped, inconsistent, or awkward to navigate</li>
+            <li>Updating content has become time-consuming or risky</li>
+            <li>You want a brochure site you can maintain without a developer</li>
+          </ul>
+          <div style="margin-top: 2rem;">
+            <img
+              src="https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/363491c2-0fbf-4c95-a152-3b5ff00d4c77/CircleTier_Member_Blue-Black-Gold%402x.png.0fc08a02f850e858ae63235d919206fd.webp?content-type=image%2Fwebp"
+              alt="Squarespace Circle Gold Partner"
+              style="height: 48px; width: auto;"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What you get -->
+  <section class="section" style="background: var(--off-white);">
+    <div class="container">
+      <span class="section-label">Deliverable</span>
+      <h2>What you get</h2>
+      <p style="max-width: 60ch; margin-top: 1rem;">
+        A website structured to answer customer questions, built to rank for the searches that matter, and straightforward enough for you to update without needing a developer on retainer. The work focuses on clarity, credibility, and conversion, not decoration.
+      </p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section-dark">
+    <div class="container">
+      <span class="section-label">How it works</span>
+      <h2>How the work runs</h2>
+      <div class="process-grid" style="grid-template-columns: repeat(3, 1fr);">
+        {steps.map(s => (
+          <div class="process-step">
+            <div class="process-step-number">{s.n}</div>
+            <h3>{s.title}</h3>
+            <p>{s.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">Squarespace work</span>
+      <h2>Portfolio</h2>
+      <div class="portfolio-grid" style="margin-top: 2rem;">
+        {portfolio.filter(p => p.img).map(p => (
+          <a class="portfolio-item" href={p.url} target="_blank" rel="noopener" aria-label={`Visit ${p.name}`}>
+            <img src={p.img} alt={`${p.name} website`} loading="lazy" />
+            <div class="portfolio-overlay">
+              <p class="portfolio-name">{p.name}</p>
+              <span class="portfolio-link">Visit site &rarr;</span>
+            </div>
+          </a>
+        ))}
+      </div>
+      <!-- Text-only entries without images -->
+      <div style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+        {portfolio.filter(p => !p.img).map(p => (
+          <a href={p.url} target="_blank" rel="noopener" style="font-size: 0.875rem; color: var(--navy-soft); font-weight: 500; text-decoration: underline; text-underline-offset: 3px;">
+            {p.name} &rarr;
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Talk through your Squarespace website</h2>
+      <p>
+        If you're planning a brochure-style website, or want an existing Squarespace site brought up to a professional standard, I can review what you have and explain what would make the biggest difference.
+      </p>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="/contact" class="btn btn-dark">Contact page</a>
+        <a href="tel:01803431013" class="btn" style="background: rgba(11,18,33,0.12); color: var(--navy);">
+          Call 01803 431013
+        </a>
+      </div>
+    </div>
+  </section>
+
+</Layout>

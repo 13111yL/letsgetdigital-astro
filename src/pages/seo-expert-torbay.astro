@@ -1,0 +1,103 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const services = [
+  { title: 'Indexation and crawl health', desc: 'Ensuring search engines can find and process your pages without wasting crawl budget on thin, duplicate, or blocked content.' },
+  { title: 'Internal linking and site structure', desc: 'Connecting your pages in ways that reflect priority, support navigation, and pass authority to the pages that need it most.' },
+  { title: 'Canonical and duplicate content', desc: 'Resolving URL variants, filter pages, and pagination issues that split authority across multiple versions of the same content.' },
+  { title: 'Structured data', desc: 'Implementing JSON-LD for products, local business, breadcrumbs, and reviews to support rich results and clearer indexation.' },
+  { title: 'Content and keyword alignment', desc: 'Matching your pages to the searches your customers actually use, with copy that addresses intent rather than padding word count.' },
+  { title: 'Technical remediation', desc: 'Fixing robots.txt conflicts, redirect chains, slow pages, and Search Console errors that are actively limiting performance.' },
+];
+---
+
+<Layout
+  title="SEO Expert in Torbay, Devon | Technical SEO & Site Structure | LetsGetDigital"
+  description="Technical SEO practitioner based in Torbay, Devon. Indexation, structured data, internal linking, and content strategy for Shopify and Squarespace sites."
+  canonical="https://letsgetdigital.net/seo-expert-torbay"
+>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">SEO expertise</span>
+      <h1>Technical SEO and site structure</h1>
+      <p>
+        Search performance that comes from structural decisions, not keyword stuffing. Focused on the changes that survive platform updates and actually compound over time.
+      </p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section">
+    <div class="container">
+      <div class="service-intro">
+        <div>
+          <span class="section-label">The approach</span>
+          <h2>SEO as an engineering problem</h2>
+          <p style="margin-top: 1rem;">
+            Most SEO problems are structural. The wrong pages are being indexed. Authority is being split across duplicate URLs. Internal links point to filtered or paginated versions of pages rather than canonical ones. Content doesn't match what customers are actually searching for.
+          </p>
+          <p style="margin-top: 1rem;">
+            Fixing these issues requires understanding how platforms like Shopify and Squarespace behave, not just what the guidelines say. I've resolved Google Search Console issues across multiple Shopify and Squarespace sites, and the fixes have held through theme updates and platform changes.
+          </p>
+          <p style="margin-top: 1rem;">
+            Work is prioritised against what will make a measurable difference, not what fills a monthly report.
+          </p>
+        </div>
+        <div>
+          <span class="section-label">Work includes</span>
+          <ul class="service-checklist">
+            {services.map(s => (
+              <li>{s.title}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Evidence -->
+  <section class="section" style="background: var(--off-white);">
+    <div class="container">
+      <span class="section-label">Example</span>
+      <h2>What results look like</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+        <div style="padding: 2rem; background: var(--white); border-radius: 4px; border-top: 3px solid var(--amber);">
+          <h3 style="font-size: 1rem; margin-bottom: 0.75rem;">TorbayMX</h3>
+          <p style="font-size: 0.9rem;">
+            Greenfield Shopify build with SEO-optimised product content. Achieved page-one rankings for competitive product terms within weeks of launch.
+          </p>
+        </div>
+        <div style="padding: 2rem; background: var(--white); border-radius: 4px; border-top: 3px solid var(--amber);">
+          <h3 style="font-size: 1rem; margin-bottom: 0.75rem;">DJM Direct</h3>
+          <p style="font-size: 0.9rem;">
+            Resolved Google Search Console errors including sitemap conflicts, robots.txt issues, and structured data gaps across a large product catalogue.
+          </p>
+        </div>
+        <div style="padding: 2rem; background: var(--white); border-radius: 4px; border-top: 3px solid var(--amber);">
+          <h3 style="font-size: 1rem; margin-bottom: 0.75rem;">Bridie &amp; Bert</h3>
+          <p style="font-size: 0.9rem;">
+            Taxonomy-aligned product categorisation and Judge.me implementation to support review stars in Google results.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Want to know what's holding your site back?</h2>
+      <p>
+        I'll review your site's structure, search performance, and indexation, and explain what would make the biggest practical difference.
+      </p>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="/contact" class="btn btn-dark">Request a review</a>
+        <a href="tel:01803431013" class="btn" style="background: rgba(11,18,33,0.12); color: var(--navy);">
+          Call 01803 431013
+        </a>
+      </div>
+    </div>
+  </section>
+
+</Layout>

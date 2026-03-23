@@ -1,0 +1,180 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const portfolio = [
+  {
+    name: 'DJM Direct',
+    desc: 'Complex product and variant logic, refurbished condition handling, shipping rules, and technical SEO.',
+    url: 'https://djmdirect.co.uk',
+    img: 'https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/9a9cc485-c149-4498-b8c3-7b5b9073cbbb/djm-2.jpg?content-type=image%2Fjpeg',
+  },
+  {
+    name: 'Gilboys',
+    desc: 'Redesign and restructuring focused on brand clarity, navigation, accessibility, and SEO foundations.',
+    url: 'https://gilboys.co.uk',
+    img: 'https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/3f6dd009-a69e-4671-9f5a-eb09f71756dd/gilboys-1.jpg',
+  },
+  {
+    name: 'Bridie & Bert',
+    desc: 'Taxonomy-aligned product categorisation, redesigned collections, technical SEO, and Judge.me integration.',
+    url: 'https://bridieandbert.co.uk',
+    img: 'https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/2ff85af0-5424-47ef-ad18-e8a92fbbf823/bridieandbert-2.jpg?content-type=image%2Fjpeg',
+  },
+  {
+    name: 'Barbuoy Cocktails',
+    desc: 'Clean product presentation, conversion-led layout, and a straightforward purchasing experience.',
+    url: 'https://barbuoycocktails.co.uk',
+    img: 'https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/e0dbafab-0c9b-4291-ab68-26625fd49893/barbuoy.jpg?content-type=image%2Fjpeg',
+  },
+  {
+    name: 'Grow Sow Greener',
+    desc: 'Clear product categorisation, straightforward navigation, and a clean purchasing experience.',
+    url: 'https://growsowgreener.co.uk',
+    img: 'https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/a3139765-d208-41df-ba63-b1bf8888f240/gsg.jpg?content-type=image%2Fjpeg',
+  },
+  {
+    name: 'TorbayMX',
+    desc: 'Greenfield Shopify build with shipping setup, product imagery, SEO content, and page-one rankings within weeks.',
+    url: 'https://torbaymx.co.uk',
+    img: 'https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/13bf9234-dec1-436c-8de1-f27ef058a93a/torbaymx-2.jpg?content-type=image%2Fjpeg',
+  },
+];
+
+const services = [
+  {
+    n: '01',
+    title: 'Shopify builds and rebuilds',
+    desc: 'Theme implementation, custom sections, collection architecture, and product data structures designed for maintainability and performance.',
+  },
+  {
+    n: '02',
+    title: 'Technical SEO and site structure',
+    desc: 'Indexation, internal linking, canonical strategy, and structured data, with practical changes that survive theme updates and app churn.',
+  },
+  {
+    n: '03',
+    title: 'Conversion and performance',
+    desc: 'Speed, UX clarity, and purchase flow improvements, prioritised against real constraints such as catalogue complexity and low traffic.',
+  },
+];
+
+const steps = [
+  { n: '01', title: 'Audit', desc: 'Review analytics, search performance, site structure, and catalogue realities to identify the few changes that matter.' },
+  { n: '02', title: 'Architecture', desc: 'Define the information structure, templates, and rules before design work, theme work, or implementation begins.' },
+  { n: '03', title: 'Implementation', desc: 'Build in a way that stays understandable: minimal moving parts, clean sections, and decisions documented.' },
+  { n: '04', title: 'Iteration', desc: 'Improve based on evidence. Prioritise search and conversion gains that compound over time.' },
+];
+---
+
+<Layout
+  title="Shopify Expert in Torquay, Devon | LetsGetDigital"
+  description="LetsGetDigital supports established brands with Shopify builds, technical remediation, and search performance work. Based in Torquay, Devon."
+  canonical="https://letsgetdigital.net/"
+>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <span class="hero-label fade-in">Shopify Partner · Squarespace Circle Gold</span>
+        <h1 class="fade-in fade-in-2">
+          Shopify expertise<br />
+          for <em>growing</em> businesses
+        </h1>
+        <p class="hero-sub fade-in fade-in-3">
+          Supporting established brands with Shopify builds, technical remediation, and search performance work that helps small businesses sell more and grow faster.
+        </p>
+        <p class="hero-location fade-in fade-in-3">Based in Torquay, Devon &middot; Working with clients across the UK</p>
+        <div class="hero-actions fade-in fade-in-4">
+          <a href="/contact" class="btn btn-primary">Request a technical review</a>
+          <a href="tel:+441803431013" class="btn btn-outline">01803 431013</a>
+        </div>
+        <div class="hero-badges fade-in fade-in-4">
+          <img
+            src="https://images.squarespace-cdn.com/content/v1/5e97237cccd13e3d29fe55a2/1587382118455-IW4PTN4UDG505JP8AX8M/shopify-partner-logo.jpg?format=400w"
+            alt="Shopify Partner"
+            width="100"
+            height="40"
+          />
+          <img
+            src="https://images.squarespace-cdn.com/content/5e97237cccd13e3d29fe55a2/363491c2-0fbf-4c95-a152-3b5ff00d4c77/CircleTier_Member_Blue-Black-Gold%402x.png.0fc08a02f850e858ae63235d919206fd.webp?content-type=image%2Fwebp"
+            alt="Squarespace Circle Gold Partner"
+            width="100"
+            height="40"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">What I do</span>
+      <h2>Services</h2>
+      <div class="services-grid">
+        {services.map(s => (
+          <div class="service-card">
+            <div class="service-number">{s.n}</div>
+            <h3>{s.title}</h3>
+            <p>{s.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section" style="background: var(--off-white); padding-block: var(--section);">
+    <div class="container">
+      <span class="section-label">Client work</span>
+      <h2>Work</h2>
+      <div class="portfolio-grid">
+        {portfolio.map(p => (
+          <a class="portfolio-item" href={p.url} target="_blank" rel="noopener" aria-label={`Visit ${p.name}`}>
+            <img src={p.img} alt={`${p.name} Shopify store`} loading="lazy" />
+            <div class="portfolio-overlay">
+              <p class="portfolio-name">{p.name}</p>
+              <p class="portfolio-desc">{p.desc}</p>
+              <span class="portfolio-link">View store &rarr;</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section-dark">
+    <div class="container">
+      <span class="section-label">Approach</span>
+      <h2>How I work</h2>
+      <div class="process-grid">
+        {steps.map(s => (
+          <div class="process-step">
+            <div class="process-step-number">{s.n}</div>
+            <h3>{s.title}</h3>
+            <p>{s.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Planning a new store or need an existing one brought up to standard?</h2>
+      <p>
+        I'll help you map the quickest route to a reliable outcome. New Shopify builds, rebuilds, and ongoing improvements.
+      </p>
+      <div style="display:flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="/contact" class="btn btn-dark">Talk through your Shopify project</a>
+        <a href="tel:01803431013" class="btn" style="background: rgba(11,18,33,0.12); color: var(--navy);">
+          Call 01803 431013
+        </a>
+      </div>
+    </div>
+  </section>
+
+</Layout>
